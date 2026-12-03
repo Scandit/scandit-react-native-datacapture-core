@@ -182,7 +182,7 @@ setCoreDefaultsLoader(initCoreDefaults);
 
 class DataCaptureVersion {
     static get pluginVersion() {
-        return '8.7.3';
+        return '8.7.4';
     }
     /**
      * Version of the native SDK the plugin is running against.
